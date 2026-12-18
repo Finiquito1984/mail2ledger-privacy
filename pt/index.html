@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Política de Privacidade — Mail2Ledger</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Política de Privacidade — Mail2Ledger</h1>
+        <a href="../">English</a>
+      </header>
+      <p><strong>Data de entrada em vigor:</strong> 18 de dezembro de 2026 &nbsp;|&nbsp; <strong>Editor:</strong> ART Apps</p>
+      <p>A extensão <strong>Mail2Ledger – Faturas de Email para Excel e Sheets</strong> para Microsoft Edge e Mozilla Firefox extrai dados de faturas a partir dos separadores abertos do Gmail ou Outlook Web (ou de ficheiros PDF/EML locais) e permite fazer Download para CSV, Excel (.xlsx) ou Google Sheets.</p>
+
+      <h2>1. Processamento 100% Local</h2>
+      <p>Toda a leitura de faturas, extração de texto de PDF, validação matemática (Subtotal + IVA = Total), deteção de fornecedores recorrentes e geração de ficheiros CSV/Excel (.xlsx) decorre <strong>100% localmente no seu browser</strong>. O Mail2Ledger não tem servidor próprio e nunca envia, armazena externamente, vende nem partilha os seus emails, anexos ou dados contabilísticos.</p>
+
+      <h2>2. Dados Guardados Localmente</h2>
+      <p>As linhas de faturas extraídas, o contador mensal do plano gratuito, as preferências de exportação e eventuais regras de fornecedores recorrentes ficam guardados apenas no armazenamento local do browser (<code>chrome.storage.local</code>). Pode limpar tudo a qualquer momento no Livro de Faturas.</p>
+
+      <h2>3. Subscrição Pro Opcional ($8.99/mês ou $69/ano)</h2>
+      <p>O plano gratuito inclui até 15 faturas extraídas por mês, verificação matemática, exportação CSV e pré-visualização de faturas em falta. A atualização para <strong>Mail2Ledger Pro ($8.99/mês ou $69/ano)</strong> é processada pela <strong>ExtensionPay</strong> e pela <strong>Stripe</strong>. A extensão apenas verifica se a licença está ativa e nunca recebe nem guarda dados do seu cartão.</p>
+
+      <h2>4. Suporte e Formulário de Contacto</h2>
+      <p>Se optar por nos contactar através do formulário abaixo (ou nas Definições da extensão), o assunto, a mensagem e o email opcional de resposta são utilizados exclusivamente para responder ao seu pedido.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Enviar mensagem</h2>
+      <p>Tem alguma dúvida sobre o Mail2Ledger ou sobre a subscrição Pro? Envie-nos uma mensagem abaixo.</p>
+      <form id="contact-form">
+        <input id="f-subject" type="text" placeholder="Assunto" required>
+        <textarea id="f-message" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+        <input id="f-reply" type="email" placeholder="O seu email (opcional, se quiser resposta)">
+        <input id="f-website" type="text" tabindex="-1" autocomplete="off" style="display:none">
+        <button id="form-submit" type="submit">Enviar mensagem</button>
+        <span id="form-status" style="margin-left:12px;font-weight:600"></span>
+      </form>
+    </div>
+  </main>
+  <script src="../site-config.js"></script>
+  <script src="../form.js"></script>
+</body>
+</html>
