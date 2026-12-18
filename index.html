@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — Mail2Ledger</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <div class="card">
+      <header>
+        <h1>Privacy Policy — Mail2Ledger</h1>
+        <a href="pt/">Português (PT)</a>
+      </header>
+      <p><strong>Effective date:</strong> 18 December 2026 &nbsp;|&nbsp; <strong>Publisher:</strong> ART Apps</p>
+      <p><strong>Mail2Ledger – Email Invoices to Excel &amp; Sheets</strong> is a browser extension for Microsoft Edge and Mozilla Firefox designed to extract invoice details from your open Gmail or Outlook Web tabs (or local PDF/EML files you drop into the extension) and export them to CSV, Excel (.xlsx), or Google Sheets.</p>
+
+      <h2>1. 100% Local Processing</h2>
+      <p>All invoice reading, PDF text extraction, math validation (Subtotal + Tax = Total), recurring vendor detection, and CSV/Excel (.xlsx) file generation happen <strong>100% locally inside your browser</strong>. Mail2Ledger does not operate a backend server and never uploads, transmits, sells, or shares your emails, attachments, invoice amounts, or accounting records.</p>
+
+      <h2>2. Data Stored Locally</h2>
+      <p>Extracted invoice rows, monthly free-tier usage counts, export preferences, and optional recurring vendor rules are stored only in your browser's local storage (<code>chrome.storage.local</code>). You can clear all stored data at any time from the Invoice Ledger.</p>
+
+      <h2>3. Optional Pro Subscription ($8.99/month or $69/year)</h2>
+      <p>The Free plan includes up to 15 extracted invoices per month, math validation, CSV export, and missing-invoice previews. Upgrading to <strong>Mail2Ledger Pro ($8.99/month or $69/year)</strong> is processed by <strong>ExtensionPay</strong> and <strong>Stripe</strong>. Mail2Ledger only checks whether your license is active and never receives or stores your payment card details.</p>
+
+      <h2>4. Support &amp; Contact Form</h2>
+      <p>If you choose to contact us using the optional message form below (or in the extension Settings), your subject, message, and optional reply address are delivered solely to respond to your request.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Contact Support</h2>
+      <p>Have a question about Mail2Ledger or your Pro subscription? Send us a message below.</p>
+      <form id="contact-form">
+        <input id="f-subject" type="text" placeholder="Subject" required>
+        <textarea id="f-message" rows="4" placeholder="How can we help?" required></textarea>
+        <input id="f-reply" type="email" placeholder="Your email (optional, if you want a reply)">
+        <input id="f-website" type="text" tabindex="-1" autocomplete="off" style="display:none">
+        <button id="form-submit" type="submit">Send message</button>
+        <span id="form-status" style="margin-left:12px;font-weight:600"></span>
+      </form>
+    </div>
+  </main>
+  <script src="site-config.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
